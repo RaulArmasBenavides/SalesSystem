@@ -1,0 +1,3 @@
+﻿class Provider extends Uploadpicture {
+
+}
